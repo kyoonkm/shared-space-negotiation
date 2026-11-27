@@ -1,0 +1,15 @@
+Car Environment Discussion
+
+Person {proposer_id} has proposed: {proposer_draft}
+
+Other initial preferences for reference:
+{other_drafts}
+
+Current situation: {scenario_description}{relationship_line}
+
+Now respond to Person {proposer_id}'s proposal.
+Add your rationale for each modality.
+
+Keep responses under 60 words.
+
+Begin responding:

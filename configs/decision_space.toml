@@ -1,0 +1,193 @@
+# Decision space.
+# Coding unit: the 9 modality groups ([group.*]), as in the agent prompt and the aggregator output.
+# The 22 reactions ([[reaction]]) describe the decision space (Sim-DSE Figure 1, label and figure_group
+# verbatim); they are not coded separately.
+#
+# Per group, a coded text gets:
+#   state          one of the group's two states, "not_mentioned", or "per_seat"
+#   per_seat       P1..P4, each one of the two states or "not_mentioned" (used only when state = "per_seat")
+#   detail_change  yes/no: same state as the current proposal, but a different level, colour, type,
+#                  or direction (e.g. brightness, volume up/down, warmer/cooler)
+#
+# separable: fixed a priori by whether the effect stays within one seat (not by hardware).
+
+coded_fields = ["state", "per_seat", "detail_change"]
+extra_values = ["not_mentioned"]
+seats = ["P1", "P2", "P3", "P4"]
+
+[group.ambient_lighting]
+label = "Ambient lighting"
+states = ["on", "off"]
+separable = true
+
+[group.display]
+label = "Display"
+states = ["on", "off"]
+separable = true
+
+[group.voice_assistant]
+label = "Voice assistant"
+states = ["active", "silent"]
+separable = false
+
+[group.music]
+label = "Music"
+states = ["playing", "none"]
+separable = false
+
+[group.podcast_audio]
+label = "Podcast / Audio"
+states = ["playing", "none"]
+separable = false
+
+[group.volume]
+label = "Volume"
+states = ["on", "muted"]
+separable = false
+
+[group.climate_air_quality]
+label = "Climate / Air quality"
+states = ["active", "off"]
+separable = true
+
+[group.windows]
+label = "Windows"
+states = ["open", "closed"]
+separable = false
+
+[group.car_controls]
+label = "Car controls (seat, mirrors, shades)"
+states = ["adjust", "leave"]
+separable = true
+
+[[reaction]]
+id = "voice_assistant"
+label = "Voice assistant"
+figure_group = "Infotainment"
+modality = "voice_assistant"
+
+[[reaction]]
+id = "display"
+label = "Display"
+figure_group = "Infotainment"
+modality = "display"
+
+[[reaction]]
+id = "volume_up"
+label = "Volume up"
+figure_group = "Speakers"
+modality = "volume"
+
+[[reaction]]
+id = "speakers_off"
+label = "Off"
+figure_group = "Speakers"
+modality = "volume"
+
+[[reaction]]
+id = "speakers_on"
+label = "On"
+figure_group = "Speakers"
+modality = "volume"
+
+[[reaction]]
+id = "volume_down"
+label = "Volume down"
+figure_group = "Speakers"
+modality = "volume"
+
+[[reaction]]
+id = "podcast_audio"
+label = "Podcast / Audio"
+figure_group = "Auditory media"
+modality = "podcast_audio"
+
+[[reaction]]
+id = "music"
+label = "Music"
+figure_group = "Auditory media"
+modality = "music"
+
+[[reaction]]
+id = "ac_heater_on"
+label = "AC / Heater on"
+figure_group = "Climate / Air quality controls"
+modality = "climate_air_quality"
+
+[[reaction]]
+id = "ac_heater_off"
+label = "AC / Heater off"
+figure_group = "Climate / Air quality controls"
+modality = "climate_air_quality"
+
+[[reaction]]
+id = "warmer_setting"
+label = "Warmer setting"
+figure_group = "Climate / Air quality controls"
+modality = "climate_air_quality"
+
+[[reaction]]
+id = "cooler_setting"
+label = "Cooler setting"
+figure_group = "Climate / Air quality controls"
+modality = "climate_air_quality"
+
+[[reaction]]
+id = "scent"
+label = "Scent"
+figure_group = "Climate / Air quality controls"
+modality = "climate_air_quality"
+
+[[reaction]]
+id = "windows_down"
+label = "Windows down"
+figure_group = "Climate / Air quality controls"
+modality = "windows"
+
+[[reaction]]
+id = "windows_up"
+label = "Windows up"
+figure_group = "Climate / Air quality controls"
+modality = "windows"
+
+[[reaction]]
+id = "lights_on"
+label = "Lights on"
+figure_group = "Ambient lightings"
+modality = "ambient_lighting"
+
+[[reaction]]
+id = "lights_off"
+label = "Lights off"
+figure_group = "Ambient lightings"
+modality = "ambient_lighting"
+
+[[reaction]]
+id = "brightness"
+label = "Brightness"
+figure_group = "Ambient lightings"
+modality = "ambient_lighting"
+
+[[reaction]]
+id = "colors"
+label = "Colors"
+figure_group = "Ambient lightings"
+modality = "ambient_lighting"
+
+[[reaction]]
+id = "seat"
+label = "Seat"
+figure_group = "Car control"
+modality = "car_controls"
+
+[[reaction]]
+id = "mirrors"
+label = "Mirrors"
+figure_group = "Car control"
+modality = "car_controls"
+
+[[reaction]]
+id = "shades"
+label = "Shades"
+figure_group = "Car control"
+modality = "car_controls"

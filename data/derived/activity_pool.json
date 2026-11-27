@@ -1,0 +1,646 @@
+[
+  {
+    "id": "eating",
+    "phrase": "eating a snack or meal",
+    "source": "driveandact",
+    "source_label": "eating",
+    "protected_state": false
+  },
+  {
+    "id": "drinking",
+    "phrase": "drinking from a bottle",
+    "source": "driveandact",
+    "source_label": "drinking",
+    "protected_state": false
+  },
+  {
+    "id": "working_on_laptop",
+    "phrase": "working on a laptop",
+    "source": "driveandact",
+    "source_label": "working_on_laptop",
+    "protected_state": false
+  },
+  {
+    "id": "reading_newspaper",
+    "phrase": "reading a newspaper",
+    "source": "driveandact",
+    "source_label": "reading_newspaper",
+    "protected_state": false
+  },
+  {
+    "id": "reading_magazine",
+    "phrase": "reading a magazine",
+    "source": "driveandact",
+    "source_label": "reading_magazine",
+    "protected_state": false
+  },
+  {
+    "id": "writing",
+    "phrase": "writing on a notepad",
+    "source": "driveandact",
+    "source_label": "writing",
+    "protected_state": false
+  },
+  {
+    "id": "watching_video",
+    "phrase": "watching a video on the cabin display",
+    "source": "driveandact",
+    "source_label": "watching_video",
+    "protected_state": false
+  },
+  {
+    "id": "talking_on_phone",
+    "phrase": "talking on the phone",
+    "source": "driveandact",
+    "source_label": "talking_on_phone",
+    "protected_state": false
+  },
+  {
+    "id": "using_phone",
+    "phrase": "texting or browsing on a phone",
+    "source": "driveandact",
+    "source_label": "using_phone",
+    "protected_state": false
+  },
+  {
+    "id": "changing_jacket",
+    "phrase": "putting on or taking off a jacket",
+    "source": "driveandact",
+    "source_label": "changing_jacket",
+    "protected_state": false
+  },
+  {
+    "id": "changing_sunglasses",
+    "phrase": "putting on or taking off sunglasses",
+    "source": "driveandact",
+    "source_label": "changing_sunglasses",
+    "protected_state": false
+  },
+  {
+    "id": "sitting_still",
+    "phrase": "sitting still, resting",
+    "source": "driveandact",
+    "source_label": "sitting_still",
+    "protected_state": true
+  },
+  {
+    "id": "searching_for_object",
+    "phrase": "looking around for an object in the cabin",
+    "source": "driveandact",
+    "source_label": "searching_for_object",
+    "protected_state": false
+  },
+  {
+    "id": "air_drumming",
+    "phrase": "air drumming",
+    "source": "kinetics700",
+    "source_label": "air drumming",
+    "protected_state": false
+  },
+  {
+    "id": "applying_cream_to_skin",
+    "phrase": "applying cream to skin",
+    "source": "kinetics700",
+    "source_label": "applying cream",
+    "protected_state": false
+  },
+  {
+    "id": "beatboxing_vocally",
+    "phrase": "beatboxing vocally",
+    "source": "kinetics700",
+    "source_label": "beatboxing",
+    "protected_state": false
+  },
+  {
+    "id": "feeling_excited",
+    "phrase": "feeling excited",
+    "source": "kinetics700",
+    "source_label": "being excited",
+    "protected_state": false
+  },
+  {
+    "id": "bending_back",
+    "phrase": "bending back",
+    "source": "kinetics700",
+    "source_label": "bending back",
+    "protected_state": false
+  },
+  {
+    "id": "blowing_bubble_gum",
+    "phrase": "blowing bubble gum",
+    "source": "kinetics700",
+    "source_label": "blowing bubble gum",
+    "protected_state": false
+  },
+  {
+    "id": "blowing_nose",
+    "phrase": "blowing nose",
+    "source": "kinetics700",
+    "source_label": "blowing nose",
+    "protected_state": false
+  },
+  {
+    "id": "braiding_hair",
+    "phrase": "braiding hair",
+    "source": "kinetics700",
+    "source_label": "braiding hair",
+    "protected_state": false
+  },
+  {
+    "id": "brushing_own_hair",
+    "phrase": "brushing own hair",
+    "source": "kinetics700",
+    "source_label": "brushing hair",
+    "protected_state": false
+  },
+  {
+    "id": "brushing_teeth",
+    "phrase": "brushing teeth",
+    "source": "kinetics700",
+    "source_label": "brushing teeth",
+    "protected_state": false
+  },
+  {
+    "id": "assembling_lego_bricks",
+    "phrase": "assembling lego bricks",
+    "source": "kinetics700",
+    "source_label": "building lego",
+    "protected_state": false
+  },
+  {
+    "id": "calculating_numbers_in_head",
+    "phrase": "calculating numbers in head",
+    "source": "kinetics700",
+    "source_label": "calculating",
+    "protected_state": false
+  },
+  {
+    "id": "stacking_cards",
+    "phrase": "stacking cards",
+    "source": "kinetics700",
+    "source_label": "card stacking",
+    "protected_state": false
+  },
+  {
+    "id": "checking_watch",
+    "phrase": "checking watch",
+    "source": "kinetics700",
+    "source_label": "checking watch",
+    "protected_state": false
+  },
+  {
+    "id": "chewing_gum",
+    "phrase": "chewing gum",
+    "source": "kinetics700",
+    "source_label": "chewing gum",
+    "protected_state": false
+  },
+  {
+    "id": "coloring_in_a_picture",
+    "phrase": "coloring in a picture",
+    "source": "kinetics700",
+    "source_label": "coloring in",
+    "protected_state": false
+  },
+  {
+    "id": "combing_hair",
+    "phrase": "combing hair",
+    "source": "kinetics700",
+    "source_label": "combing hair",
+    "protected_state": false
+  },
+  {
+    "id": "coughing",
+    "phrase": "coughing",
+    "source": "kinetics700",
+    "source_label": "coughing",
+    "protected_state": false
+  },
+  {
+    "id": "counting_money",
+    "phrase": "counting money",
+    "source": "kinetics700",
+    "source_label": "counting money",
+    "protected_state": false
+  },
+  {
+    "id": "cracking_neck",
+    "phrase": "cracking neck",
+    "source": "kinetics700",
+    "source_label": "cracking neck",
+    "protected_state": false
+  },
+  {
+    "id": "crocheting_with_yarn",
+    "phrase": "crocheting with yarn",
+    "source": "kinetics700",
+    "source_label": "crocheting",
+    "protected_state": false
+  },
+  {
+    "id": "crying",
+    "phrase": "crying",
+    "source": "kinetics700",
+    "source_label": "crying",
+    "protected_state": false
+  },
+  {
+    "id": "curling_eyelashes",
+    "phrase": "curling eyelashes",
+    "source": "kinetics700",
+    "source_label": "curling eyelashes",
+    "protected_state": false
+  },
+  {
+    "id": "assembling_a_jigsaw_puzzle",
+    "phrase": "assembling a jigsaw puzzle",
+    "source": "kinetics700",
+    "source_label": "doing jigsaw puzzle",
+    "protected_state": false
+  },
+  {
+    "id": "solving_a_sudoku_puzzle",
+    "phrase": "solving a sudoku puzzle",
+    "source": "kinetics700",
+    "source_label": "doing sudoku",
+    "protected_state": false
+  },
+  {
+    "id": "embroidering_by_hand",
+    "phrase": "embroidering by hand",
+    "source": "kinetics700",
+    "source_label": "embroidering",
+    "protected_state": false
+  },
+  {
+    "id": "fidgeting",
+    "phrase": "fidgeting",
+    "source": "kinetics700",
+    "source_label": "fidgeting",
+    "protected_state": false
+  },
+  {
+    "id": "filling_eyebrows_with_makeup",
+    "phrase": "filling eyebrows with makeup",
+    "source": "kinetics700",
+    "source_label": "filling eyebrows",
+    "protected_state": false
+  },
+  {
+    "id": "fixing_hair",
+    "phrase": "fixing hair",
+    "source": "kinetics700",
+    "source_label": "fixing hair",
+    "protected_state": false
+  },
+  {
+    "id": "folding_clothes_on_lap",
+    "phrase": "folding clothes on lap",
+    "source": "kinetics700",
+    "source_label": "folding clothes",
+    "protected_state": false
+  },
+  {
+    "id": "folding_napkins",
+    "phrase": "folding napkins",
+    "source": "kinetics700",
+    "source_label": "folding napkins",
+    "protected_state": false
+  },
+  {
+    "id": "folding_paper",
+    "phrase": "folding paper",
+    "source": "kinetics700",
+    "source_label": "folding paper",
+    "protected_state": false
+  },
+  {
+    "id": "doing_front_raises",
+    "phrase": "doing front raises",
+    "source": "kinetics700",
+    "source_label": "front raises",
+    "protected_state": false
+  },
+  {
+    "id": "gargling",
+    "phrase": "gargling",
+    "source": "kinetics700",
+    "source_label": "gargling",
+    "protected_state": false
+  },
+  {
+    "id": "headbanging_to_music",
+    "phrase": "headbanging to music",
+    "source": "kinetics700",
+    "source_label": "headbanging",
+    "protected_state": false
+  },
+  {
+    "id": "straightening_hair",
+    "phrase": "straightening hair",
+    "source": "kinetics700",
+    "source_label": "ironing hair",
+    "protected_state": false
+  },
+  {
+    "id": "knitting",
+    "phrase": "knitting",
+    "source": "kinetics700",
+    "source_label": "knitting",
+    "protected_state": false
+  },
+  {
+    "id": "laughing",
+    "phrase": "laughing",
+    "source": "kinetics700",
+    "source_label": "laughing",
+    "protected_state": false
+  },
+  {
+    "id": "lifting_a_hat",
+    "phrase": "lifting a hat",
+    "source": "kinetics700",
+    "source_label": "lifting hat",
+    "protected_state": false
+  },
+  {
+    "id": "listening_to_headphones",
+    "phrase": "listening to headphones",
+    "source": "kinetics700",
+    "source_label": "listening with headphones",
+    "protected_state": false
+  },
+  {
+    "id": "looking_in_mirror",
+    "phrase": "looking in mirror",
+    "source": "kinetics700",
+    "source_label": "looking in mirror",
+    "protected_state": false
+  },
+  {
+    "id": "twisting_balloons_into_shapes",
+    "phrase": "twisting balloons into shapes",
+    "source": "kinetics700",
+    "source_label": "making balloon shapes",
+    "protected_state": false
+  },
+  {
+    "id": "folding_paper_airplanes",
+    "phrase": "folding paper airplanes",
+    "source": "kinetics700",
+    "source_label": "making paper aeroplanes",
+    "protected_state": false
+  },
+  {
+    "id": "needle_felting_wool",
+    "phrase": "needle felting wool",
+    "source": "kinetics700",
+    "source_label": "needle felting",
+    "protected_state": false
+  },
+  {
+    "id": "opening_a_present",
+    "phrase": "opening a present",
+    "source": "kinetics700",
+    "source_label": "opening present",
+    "protected_state": false
+  },
+  {
+    "id": "playing_video_game",
+    "phrase": "playing video game",
+    "source": "kinetics700",
+    "source_label": "playing controller",
+    "protected_state": false
+  },
+  {
+    "id": "solving_a_rubik_s_cube",
+    "phrase": "solving a rubik's cube",
+    "source": "kinetics700",
+    "source_label": "playing rubiks cube",
+    "protected_state": false
+  },
+  {
+    "id": "putting_in_contact_lenses",
+    "phrase": "putting in contact lenses",
+    "source": "kinetics700",
+    "source_label": "putting in contact lenses",
+    "protected_state": false
+  },
+  {
+    "id": "applying_eyeliner",
+    "phrase": "applying eyeliner",
+    "source": "kinetics700",
+    "source_label": "putting on eyeliner",
+    "protected_state": false
+  },
+  {
+    "id": "applying_foundation_makeup",
+    "phrase": "applying foundation makeup",
+    "source": "kinetics700",
+    "source_label": "putting on foundation",
+    "protected_state": false
+  },
+  {
+    "id": "applying_lipstick",
+    "phrase": "applying lipstick",
+    "source": "kinetics700",
+    "source_label": "putting on lipstick",
+    "protected_state": false
+  },
+  {
+    "id": "applying_mascara",
+    "phrase": "applying mascara",
+    "source": "kinetics700",
+    "source_label": "putting on mascara",
+    "protected_state": false
+  },
+  {
+    "id": "tearing_paper_by_hand",
+    "phrase": "tearing paper by hand",
+    "source": "kinetics700",
+    "source_label": "ripping paper",
+    "protected_state": false
+  },
+  {
+    "id": "scrubbing_face",
+    "phrase": "scrubbing face",
+    "source": "kinetics700",
+    "source_label": "scrubbing face",
+    "protected_state": false
+  },
+  {
+    "id": "shining_a_flashlight",
+    "phrase": "shining a flashlight",
+    "source": "kinetics700",
+    "source_label": "shining flashlight",
+    "protected_state": false
+  },
+  {
+    "id": "shouting",
+    "phrase": "shouting",
+    "source": "kinetics700",
+    "source_label": "shouting",
+    "protected_state": false
+  },
+  {
+    "id": "shuffling_playing_cards",
+    "phrase": "shuffling playing cards",
+    "source": "kinetics700",
+    "source_label": "shuffling cards",
+    "protected_state": false
+  },
+  {
+    "id": "singing",
+    "phrase": "singing",
+    "source": "kinetics700",
+    "source_label": "singing",
+    "protected_state": false
+  },
+  {
+    "id": "sleeping",
+    "phrase": "sleeping",
+    "source": "kinetics700",
+    "source_label": "sleeping",
+    "protected_state": true
+  },
+  {
+    "id": "sneezing",
+    "phrase": "sneezing",
+    "source": "kinetics700",
+    "source_label": "sneezing",
+    "protected_state": false
+  },
+  {
+    "id": "stacking_dice",
+    "phrase": "stacking dice",
+    "source": "kinetics700",
+    "source_label": "stacking dice",
+    "protected_state": false
+  },
+  {
+    "id": "stretching_arm",
+    "phrase": "stretching arm",
+    "source": "kinetics700",
+    "source_label": "stretching arm",
+    "protected_state": false
+  },
+  {
+    "id": "stretching_leg",
+    "phrase": "stretching leg",
+    "source": "kinetics700",
+    "source_label": "stretching leg",
+    "protected_state": false
+  },
+  {
+    "id": "sucking_a_lollipop",
+    "phrase": "sucking a lollipop",
+    "source": "kinetics700",
+    "source_label": "sucking lolly",
+    "protected_state": false
+  },
+  {
+    "id": "taking_photos",
+    "phrase": "taking photos",
+    "source": "kinetics700",
+    "source_label": "taking photo",
+    "protected_state": false
+  },
+  {
+    "id": "flipping_a_coin",
+    "phrase": "flipping a coin",
+    "source": "kinetics700",
+    "source_label": "tossing coin",
+    "protected_state": false
+  },
+  {
+    "id": "tying_a_bow_tie",
+    "phrase": "tying a bow tie",
+    "source": "kinetics700",
+    "source_label": "tying bow tie",
+    "protected_state": false
+  },
+  {
+    "id": "tying_a_necktie",
+    "phrase": "tying a necktie",
+    "source": "kinetics700",
+    "source_label": "tying necktie",
+    "protected_state": false
+  },
+  {
+    "id": "tying_shoe_laces",
+    "phrase": "tying shoe laces",
+    "source": "kinetics700",
+    "source_label": "tying shoe laces",
+    "protected_state": false
+  },
+  {
+    "id": "using_an_inhaler",
+    "phrase": "using an inhaler",
+    "source": "kinetics700",
+    "source_label": "using inhaler",
+    "protected_state": false
+  },
+  {
+    "id": "waking_up",
+    "phrase": "waking up",
+    "source": "kinetics700",
+    "source_label": "waking up",
+    "protected_state": false
+  },
+  {
+    "id": "whistling",
+    "phrase": "whistling",
+    "source": "kinetics700",
+    "source_label": "whistling",
+    "protected_state": false
+  },
+  {
+    "id": "wrapping_a_gift",
+    "phrase": "wrapping a gift",
+    "source": "kinetics700",
+    "source_label": "wrapping present",
+    "protected_state": false
+  },
+  {
+    "id": "yawning",
+    "phrase": "yawning",
+    "source": "kinetics700",
+    "source_label": "yawning",
+    "protected_state": false
+  },
+  {
+    "id": "curling_hair",
+    "phrase": "curling hair",
+    "source": "kinetics700",
+    "source_label": "curling hair",
+    "protected_state": false
+  },
+  {
+    "id": "sketching",
+    "phrase": "sketching",
+    "source": "kinetics700",
+    "source_label": "drawing",
+    "protected_state": false
+  },
+  {
+    "id": "massaging_own_neck",
+    "phrase": "massaging own neck",
+    "source": "kinetics700",
+    "source_label": "massaging neck",
+    "protected_state": false
+  },
+  {
+    "id": "packing_a_small_bag",
+    "phrase": "packing a small bag",
+    "source": "kinetics700",
+    "source_label": "packing",
+    "protected_state": false
+  },
+  {
+    "id": "putting_on_shoes",
+    "phrase": "putting on shoes",
+    "source": "kinetics700",
+    "source_label": "putting on shoes",
+    "protected_state": false
+  }
+]

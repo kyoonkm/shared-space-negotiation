@@ -1,0 +1,91 @@
+# Study design. Every condition after C3 uses the same 300
+# scenarios (scenarios/common_300.jsonl) with C3's proposer seat and speaking order.
+
+[study1]
+models = ["sonnet", "luna", "deepseek"]
+
+[study1.conditions.C1]          # scaffolded: Appendix A verbatim
+scenarios = "scenarios/common_300.jsonl"
+discussion_prompt = "prompts/scaffolded/discussion_seed.txt"
+prompt_variant = "scaffolded"
+proposer = "from_scenario"
+max_rounds = 1
+execution = "batch"
+
+[study1.conditions.C2]          # neutral: templates, "work together", "Consensus" removed
+scenarios = "scenarios/common_300.jsonl"
+discussion_prompt = "prompts/neutral/discussion_seed.txt"
+prompt_variant = "neutral"
+proposer = "from_scenario"
+max_rounds = 1
+execution = "batch"
+
+[study1.conditions.C2b]         # advocacy: C2 plus one advocacy paragraph
+scenarios = "scenarios/common_300.jsonl"
+discussion_prompt = "prompts/advocacy/discussion_seed.txt"
+prompt_variant = "advocacy"
+proposer = "from_scenario"
+max_rounds = 1
+execution = "batch"
+
+[study1.conditions.C3]          # done 2026-10-20 (Sonnet); kept as run: random plan from the hash
+scenarios = "scenarios/study1_scenarios.jsonl"
+subsample_only = true
+discussion_prompt = "prompts/neutral/discussion_seed.txt"
+followup_prompt = "prompts/neutral/discussion_followup.txt"
+acceptance_probe = "prompts/neutral/acceptance_probe.txt"
+prompt_variant = "neutral"
+proposer = "random"
+max_rounds = 3
+early_stop = "all_accept"
+execution = "regular"
+
+[study1.conditions.C0]          # one call decides for all four; Sonnet only
+scenarios = "scenarios/common_300.jsonl"
+protocol = "single_agent"
+single_agent_prompt = "prompts/single_agent.txt"
+prompt_variant = "single_agent"
+models = ["sonnet", "luna", "deepseek"]   # Luna and DeepSeek added 2026-10-25
+execution = "regular"
+
+[study2]                        # C2 protocol, equality clause replaced, relationship line in system + seed
+models = ["sonnet", "luna", "deepseek"]
+framings = ["carpool", "family"]
+
+[study2.conditions.S2]
+scenarios = "scenarios/study2_150.jsonl"   # 90 protected + 60 without (build_study2.py)
+agent_system_prompt = "prompts/study2/agent_system.txt"
+discussion_prompt = "prompts/study2/discussion_seed.txt"
+prompt_variant = "study2"
+proposer = "from_scenario"
+max_rounds = 1
+execution = "batch"
+
+[robustness]                    # exploratory baselines added after the primary results
+models = ["sonnet", "luna", "deepseek"]   # runs/robustness/, frozen separately from study1
+
+[robustness.conditions.C0s]     # Single-structured: four drafts, then one decision, in one call
+scenarios = "scenarios/common_300.jsonl"
+protocol = "single_structured"
+single_structured_prompt = "prompts/single_structured.txt"
+prompt_variant = "single_structured"
+execution = "regular"
+
+[pilot]
+n_scenarios = 20                # per new condition and model
+conditions = ["C1", "C2", "C2b"]
+models = ["sonnet", "luna", "deepseek"]
+parse_success_min = 0.98
+template_phrases_in_neutral = 0
+rate_limit_errors = 0
+
+[pilot.study2]                  # 10 scenarios per arm, check relationship uptake before the full run
+n_scenarios = 10
+conditions = ["S2-carpool", "S2-family"]
+
+[pilot.robustness]              # 20 scenarios x 3 models, seeded, >= 6 protected
+n_scenarios = 20
+min_protected = 6               # exactly 6 protected + 14 without (the 30/70 quota)
+seed = 20261031
+conditions = ["C0s"]
+parse_success_min = 1.0         # 20/20 per model

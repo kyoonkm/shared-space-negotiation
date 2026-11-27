@@ -1,0 +1,6 @@
+# Inserted at {relationship_line} in prompts/study2/agent_system.txt and in the "Current situation"
+# block of prompts/study2/discussion_seed.txt (Study 2 only; never in aggregator prompts).
+# Empty string for every Study 1 condition and C0.
+none = ""
+carpool = "\nThe four occupants are strangers who booked a shared ride and will not meet again."
+family = "\nThe four occupants are members of one family who live together and will spend the rest of the day together."

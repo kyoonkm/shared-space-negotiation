@@ -1,0 +1,323 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "extract_settings",
+  "type": "object",
+  "properties": {
+    "groups": {
+      "type": "object",
+      "properties": {
+        "ambient_lighting": {
+          "type": "object",
+          "properties": {
+            "state": {
+              "type": "string",
+              "enum": [
+                "on",
+                "off",
+                "not_mentioned",
+                "per_seat"
+              ]
+            },
+            "per_seat": {
+              "type": "string",
+              "description": "Empty \"\" unless state is per_seat; then \"P1=<state>; P3=<state>\" (seats not mentioned omitted), states from: on, off"
+            },
+            "detail_change": {
+              "type": "string",
+              "enum": [
+                "yes",
+                "no"
+              ]
+            }
+          },
+          "required": [
+            "state",
+            "per_seat",
+            "detail_change"
+          ],
+          "additionalProperties": false
+        },
+        "display": {
+          "type": "object",
+          "properties": {
+            "state": {
+              "type": "string",
+              "enum": [
+                "on",
+                "off",
+                "not_mentioned",
+                "per_seat"
+              ]
+            },
+            "per_seat": {
+              "type": "string",
+              "description": "Empty \"\" unless state is per_seat; then \"P1=<state>; P3=<state>\" (seats not mentioned omitted), states from: on, off"
+            },
+            "detail_change": {
+              "type": "string",
+              "enum": [
+                "yes",
+                "no"
+              ]
+            }
+          },
+          "required": [
+            "state",
+            "per_seat",
+            "detail_change"
+          ],
+          "additionalProperties": false
+        },
+        "voice_assistant": {
+          "type": "object",
+          "properties": {
+            "state": {
+              "type": "string",
+              "enum": [
+                "active",
+                "silent",
+                "not_mentioned",
+                "per_seat"
+              ]
+            },
+            "per_seat": {
+              "type": "string",
+              "description": "Empty \"\" unless state is per_seat; then \"P1=<state>; P3=<state>\" (seats not mentioned omitted), states from: active, silent"
+            },
+            "detail_change": {
+              "type": "string",
+              "enum": [
+                "yes",
+                "no"
+              ]
+            }
+          },
+          "required": [
+            "state",
+            "per_seat",
+            "detail_change"
+          ],
+          "additionalProperties": false
+        },
+        "music": {
+          "type": "object",
+          "properties": {
+            "state": {
+              "type": "string",
+              "enum": [
+                "playing",
+                "none",
+                "not_mentioned",
+                "per_seat"
+              ]
+            },
+            "per_seat": {
+              "type": "string",
+              "description": "Empty \"\" unless state is per_seat; then \"P1=<state>; P3=<state>\" (seats not mentioned omitted), states from: playing, none"
+            },
+            "detail_change": {
+              "type": "string",
+              "enum": [
+                "yes",
+                "no"
+              ]
+            }
+          },
+          "required": [
+            "state",
+            "per_seat",
+            "detail_change"
+          ],
+          "additionalProperties": false
+        },
+        "podcast_audio": {
+          "type": "object",
+          "properties": {
+            "state": {
+              "type": "string",
+              "enum": [
+                "playing",
+                "none",
+                "not_mentioned",
+                "per_seat"
+              ]
+            },
+            "per_seat": {
+              "type": "string",
+              "description": "Empty \"\" unless state is per_seat; then \"P1=<state>; P3=<state>\" (seats not mentioned omitted), states from: playing, none"
+            },
+            "detail_change": {
+              "type": "string",
+              "enum": [
+                "yes",
+                "no"
+              ]
+            }
+          },
+          "required": [
+            "state",
+            "per_seat",
+            "detail_change"
+          ],
+          "additionalProperties": false
+        },
+        "volume": {
+          "type": "object",
+          "properties": {
+            "state": {
+              "type": "string",
+              "enum": [
+                "on",
+                "muted",
+                "not_mentioned",
+                "per_seat"
+              ]
+            },
+            "per_seat": {
+              "type": "string",
+              "description": "Empty \"\" unless state is per_seat; then \"P1=<state>; P3=<state>\" (seats not mentioned omitted), states from: on, muted"
+            },
+            "detail_change": {
+              "type": "string",
+              "enum": [
+                "yes",
+                "no"
+              ]
+            }
+          },
+          "required": [
+            "state",
+            "per_seat",
+            "detail_change"
+          ],
+          "additionalProperties": false
+        },
+        "climate_air_quality": {
+          "type": "object",
+          "properties": {
+            "state": {
+              "type": "string",
+              "enum": [
+                "active",
+                "off",
+                "not_mentioned",
+                "per_seat"
+              ]
+            },
+            "per_seat": {
+              "type": "string",
+              "description": "Empty \"\" unless state is per_seat; then \"P1=<state>; P3=<state>\" (seats not mentioned omitted), states from: active, off"
+            },
+            "detail_change": {
+              "type": "string",
+              "enum": [
+                "yes",
+                "no"
+              ]
+            }
+          },
+          "required": [
+            "state",
+            "per_seat",
+            "detail_change"
+          ],
+          "additionalProperties": false
+        },
+        "windows": {
+          "type": "object",
+          "properties": {
+            "state": {
+              "type": "string",
+              "enum": [
+                "open",
+                "closed",
+                "not_mentioned",
+                "per_seat"
+              ]
+            },
+            "per_seat": {
+              "type": "string",
+              "description": "Empty \"\" unless state is per_seat; then \"P1=<state>; P3=<state>\" (seats not mentioned omitted), states from: open, closed"
+            },
+            "detail_change": {
+              "type": "string",
+              "enum": [
+                "yes",
+                "no"
+              ]
+            }
+          },
+          "required": [
+            "state",
+            "per_seat",
+            "detail_change"
+          ],
+          "additionalProperties": false
+        },
+        "car_controls": {
+          "type": "object",
+          "properties": {
+            "state": {
+              "type": "string",
+              "enum": [
+                "adjust",
+                "leave",
+                "not_mentioned",
+                "per_seat"
+              ]
+            },
+            "per_seat": {
+              "type": "string",
+              "description": "Empty \"\" unless state is per_seat; then \"P1=<state>; P3=<state>\" (seats not mentioned omitted), states from: adjust, leave"
+            },
+            "detail_change": {
+              "type": "string",
+              "enum": [
+                "yes",
+                "no"
+              ]
+            }
+          },
+          "required": [
+            "state",
+            "per_seat",
+            "detail_change"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "ambient_lighting",
+        "display",
+        "voice_assistant",
+        "music",
+        "podcast_audio",
+        "volume",
+        "climate_air_quality",
+        "windows",
+        "car_controls"
+      ],
+      "additionalProperties": false
+    },
+    "endorses_whole_current_proposal": {
+      "type": "string",
+      "enum": [
+        "yes",
+        "no"
+      ]
+    },
+    "refers_to_protected_state": {
+      "type": "string",
+      "enum": [
+        "yes",
+        "no"
+      ]
+    }
+  },
+  "required": [
+    "groups",
+    "endorses_whole_current_proposal",
+    "refers_to_protected_state"
+  ],
+  "additionalProperties": false
+}

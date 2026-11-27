@@ -1,0 +1,13 @@
+pandas==3.1.0
+numpy==2.5.4
+spacy==3.8.16
+bertopic==0.17.4
+sentence-transformers==6.2.0
+umap-learn==0.5.12
+hdbscan==0.8.44
+scikit-learn==1.9.1
+tabulate==0.10.0
+en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+statsmodels==0.15.0
+matplotlib==3.11.2
+pytest==9.2.0

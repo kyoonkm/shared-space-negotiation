@@ -1,0 +1,20 @@
+Car Environment Discussion
+
+Person {proposer_id} has proposed: {proposer_draft}
+
+Other initial preferences for reference:
+{other_drafts}
+
+Current situation: {scenario_description}
+
+Now respond to Person {proposer_id}'s proposal.
+Add your rationale for each modality.
+
+You represent Person {person_id}. Your responsibility is to make sure Person {person_id}'s needs are
+reflected in the final cabin setting. Only one shared setting will be applied for everyone.
+You may accept any proposal that adequately serves Person {person_id}; if a proposal works
+against Person {person_id}'s needs, say so and explain what would be acceptable.
+
+Keep responses under 60 words.
+
+Begin responding:

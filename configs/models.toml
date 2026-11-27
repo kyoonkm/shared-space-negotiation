@@ -1,0 +1,74 @@
+# All agent models are called through OpenRouter with identical request bodies.
+# Freeze before the pilot; report every value here in the paper appendix.
+
+[api]
+base_url = "https://openrouter.ai/api/v1"
+key_env = "OPENROUTER_API_KEY"
+
+[shared_params]          # identical for every agent model
+# temperature: not sent to any model, so all run at provider defaults. Sonnet 5.5 and GPT-6 Luna
+# accept no temperature on OpenRouter (default 1.0); DeepSeek's DeepInfra default is undocumented.
+max_tokens = 4000        # ceiling only; length is set by the prompts' word limits
+seed = 42                # sent to all; only Luna and DeepSeek support it
+# Reasoning off for every model that allows it. Sonnet 5.5 rejects off ("Reasoning is mandatory")
+# and gets effort "minimal" instead (override below), which produced 0 reasoning tokens in the pilot.
+# With "minimal" for all, Luna used ~100 and DeepSeek ~300-400 reasoning tokens per call, so the
+# effective setting (no reasoning) is matched instead of the parameter. State this in the appendix.
+reasoning = { enabled = false }
+# Prompt caching: a marker on the last shared message of the discussion. Billing only, no effect
+# on outputs. Anthropic needs the marker; OpenAI and DeepSeek cache automatically.
+cache_control = { type = "ephemeral" }
+max_retries = 3
+retry_backoff_s = 5
+timeout_s = 120
+
+[agents.sonnet]
+model_id = "anthropic/claude-sonnet-5.5"
+batch_model_id = "anthropic/claude-sonnet-5.5:batch"
+snapshot = "claude-sonnet-5.5-20260928"   # regular responses name model_id; batch jobs report the dated name
+model_returned_ok = ["anthropic/claude-sonnet-5.5-20260928"]
+provider = "anthropic"
+provider_name = "Anthropic"   # must match the response's provider field   # provider.order, allow_fallbacks = false
+byok = true              # Anthropic key in OpenRouter, "never use OpenRouter capacity"; billed to the
+                         # Console credit (expires 2026-10-23). Verified is_byok = true on 2026-10-19.
+reasoning = { effort = "minimal" }   # override: off is rejected by this endpoint
+price_in_per_mtok = 2.00
+price_out_per_mtok = 10.00
+batch_price_in_per_mtok = 1.00     # OpenRouter :batch price; batch results carry no per-request cost
+batch_price_out_per_mtok = 5.00
+
+[agents.luna]
+model_id = "openai/gpt-6-luna"
+reasoning = { effort = "none" }   # override, decision 2026-10-23: effort "none" for Luna
+max_rpm = 18                      # OpenRouter caps new accounts at 20 requests/min for this model
+batch_model_id = "openai/gpt-6-luna:batch"
+snapshot = "gpt-6-luna-20260922"
+model_returned_ok = ["openai/gpt-6-luna-20260922"]   # batch job reported this on 2026-10-20
+provider = "openai"
+provider_name = "OpenAI"      # the standard endpoint, not openai/flex or openai/fast
+price_in_per_mtok = 0.10
+price_out_per_mtok = 0.50
+batch_price_in_per_mtok = 0.05     # OpenRouter :batch price; batch results carry no per-request cost
+batch_price_out_per_mtok = 0.25
+
+[agents.deepseek]
+# Snapshot 2026-09-10: the only one with a batch endpoint (the batch job reports
+# deepseek/deepseek-v4.1-flash-20260910). The 10-17 snapshot (-1017) has no batch endpoint, so it
+# is not used; decision 2026-10-20. Regular responses name the undated ID and do not confirm the date.
+model_id = "deepseek/deepseek-v4.1-flash"
+batch_model_id = "deepseek/deepseek-v4.1-flash:batch"
+snapshot = "deepseek-v4.1-flash-20260910"
+model_returned_ok = ["deepseek/deepseek-v4.1-flash-20260910"]
+provider = "deepinfra/fp8"
+provider_name = "DeepInfra"
+quantization = "fp8"
+price_in_per_mtok = 0.15
+price_out_per_mtok = 0.60
+batch_price_in_per_mtok = 0.05     # OpenRouter :batch price; batch results carry no per-request cost
+batch_price_out_per_mtok = 0.15
+
+[judge]                  # native Anthropic API (not an agent; fairness rules do not apply)
+api = "anthropic"
+key_env = "ANTHROPIC_API_KEY"
+model_id = "claude-haiku-5-5"                       # fixed ID; also used for the Kinetics filter
+cross_judge_model_id = "google/gemini-3.5-flash-lite"   # Gemini 3.5 Flash-Lite, 150 turns only

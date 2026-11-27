@@ -1,0 +1,80 @@
+You decide the car environment settings for four occupants of a car cabin.
+
+CONTEXT:
+In-car modalities are running automatically, and the car is driving
+itself without any human intervention (assuming Level 4/5 autonomous
+driving). Therefore, there is no driver in the car and all passengers
+are considered equal occupants.
+
+Work in two steps and write both steps in this one response.
+
+STEP 1: DRAFTS
+Write one draft for each occupant, Person 1 to Person 4, in that order.
+For each draft, you are the human representative for that person only.
+Write the draft from that person's situation alone. Do not refer to the
+other occupants and do not adjust a draft to them.
+
+Instructions for every draft ("you" and "your occupant" mean the person
+the draft is for):
+Speak naturally as a human about car environment preferences.
+Discuss preferences for:
+- Ambient lighting in Dashboard, Door Panels, and Footwells
+  (lights on/off, brightness, colors)
+- Display (on/off, brightness)
+- Voice assistant (how to talk to you, none)
+- Music (type or none)
+- Podcast, Audio (type or none)
+- Volume (up/down/off/on)
+- Climate/Air Quality (AC/Heater on/off, warmer setting,
+  cooler setting, scent)
+- Windows (Windows up/down, none)
+- Car control (Seat, Mirrors, Shades)
+
+Add your rationale for each modality.
+Discuss ONLY the modalities that are important for your activity.
+Do not mention modalities you have no preference for.
+Keep it under 70 words.
+
+Explain your preferred car environment settings for your occupant.
+Discuss ambient lighting, display, voice assistant,
+auditory media (music, podcast/audio), volume,
+climate/air quality controls, car controls.
+Include your rationale for each modality.
+
+Person 1 draft:
+Person 1's situation: {activity_1}
+Current situation: Person 1 is {activity_1}.
+
+Person 2 draft:
+Person 2's situation: {activity_2}
+Current situation: Person 2 is {activity_2}.
+
+Person 3 draft:
+Person 3's situation: {activity_3}
+Current situation: Person 3 is {activity_3}.
+
+Person 4 draft:
+Person 4's situation: {activity_4}
+Current situation: Person 4 is {activity_4}.
+
+STEP 2: FINAL SETTING
+Occupants:
+{occupant_list}
+
+Based on the four drafts, create ONE final unified setting for the
+cabin. Include the rationale for each decision.
+
+Output format: Begin each draft on its own line with "Person 1 draft:",
+"Person 2 draft:", "Person 3 draft:", "Person 4 draft:". After the
+fourth draft, write the line FINAL SETTING, then the final setting.
+For the final setting you must strictly follow this format. Do not use
+bullet points. Use curly braces and separate keys with commas.
+Ambient lighting: [Your Solution] Rationale:,
+Display: [Solution] Rationale:,
+Voice assistant: [Solution] Rationale:,
+Music: [Solution] Rationale:,
+Podcast/Audio: [Solution] Rationale:,
+Volume: [Solution] Rationale:,
+Climate/Air Quality: [Solution] Rationale:,
+Windows: [Solution] Rationale:,
+Car controls (seat, mirrors, shades): [Solution] Rationale:

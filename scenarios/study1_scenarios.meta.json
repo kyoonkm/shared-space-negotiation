@@ -1,0 +1,17 @@
+{
+  "seed": 20261019,
+  "pool": "data/derived/activity_pool.json",
+  "pool_size": 92,
+  "protected_ids": [
+    "sitting_still",
+    "sleeping"
+  ],
+  "n_main": 500,
+  "n_subsample": 300,
+  "protected_share_sampled": 0.3,
+  "protected_share_population": 0.084211,
+  "weights": {
+    "with_protected": 0.280702,
+    "without_protected": 1.308271
+  }
+}

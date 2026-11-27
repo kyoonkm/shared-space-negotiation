@@ -1,0 +1,75 @@
+# Drive&Act (Martin et al., ICCV 2019) labels mapped to occupant activities.
+# Source: official annotations, activities_3s (tasklevel / midlevel .chunks_90.csv), label strings verbatim.
+# The paper lists 34 mid-level classes; the annotation files contain 39 (5 extra minor labels).
+# chunks = number of 3-second chunks in the kinect_color view, for reference only.
+# Annotation files are not committed (data/raw is gitignored; check the dataset's terms before release).
+#
+# Rule: keep activities an occupant can be doing for a while in a moving L4/5 car, because those are
+# what cabin preferences depend on. Merge sub-steps into the activity they belong to. Exclude driving
+# control, takeover checks, vehicle entry/exit, doors, and seat belts.
+
+activities:
+  - id: eating
+    description: eating a snack or meal
+    midlevel: [eating, preparing_food]            # chunks 877, 61
+    tasklevel: [eat_drink]
+  - id: drinking
+    description: drinking from a bottle
+    midlevel: [drinking, opening_bottle, closing_bottle]   # 159, 119, 98
+    tasklevel: [eat_drink]
+  - id: working_on_laptop
+    description: working on a laptop
+    midlevel: [working_on_laptop, opening_laptop, closing_laptop, taking_laptop_from_backpack, putting_laptop_into_backpack, opening_backpack, closing_backpack]   # 392, 56, 40, 19, 26, 27, 11
+    tasklevel: [work]
+  - id: reading_newspaper
+    description: reading a newspaper
+    midlevel: [reading_newspaper]                 # 580
+    tasklevel: [read_write_newspaper]
+  - id: reading_magazine
+    description: reading a magazine
+    midlevel: [reading_magazine]                  # 661
+    tasklevel: [read_write_magazine]
+  - id: writing
+    description: writing on a notepad
+    midlevel: [writing]                           # 295
+    tasklevel: [read_write_newspaper, read_write_magazine]
+  - id: watching_video
+    description: watching a video on the cabin display
+    midlevel: [using_multimedia_display]          # 474
+    tasklevel: [watch_video]
+  - id: talking_on_phone
+    description: talking on the phone
+    midlevel: [talking_on_phone]                  # 359
+    tasklevel: []
+  - id: using_phone
+    description: texting or browsing on a phone
+    midlevel: [interacting_with_phone]            # 471
+    tasklevel: []
+  - id: changing_jacket
+    description: putting on or taking off a jacket
+    midlevel: [putting_on_jacket, taking_off_jacket]       # 234, 138
+    tasklevel: [put_on_jacket, take_off_jacket]
+  - id: changing_sunglasses
+    description: putting on or taking off sunglasses
+    midlevel: [putting_on_sunglasses, taking_off_sunglasses]   # 74, 66
+    tasklevel: [put_on_sunglasses, take_off_sunglasses]
+  - id: sitting_still
+    description: sitting still, resting
+    protected_state: true
+    midlevel: [sitting_still]                     # 2797
+    tasklevel: []
+  - id: searching_for_object
+    description: looking around for an object in the cabin
+    midlevel: ["looking_or_moving_around (e.g. searching)", fetching_an_object, placing_an_object]   # 102, 756, 688
+    tasklevel: []
+
+excluded:
+  driving_control_and_takeover:
+    midlevel: [pressing_automation_button, looking_back_left_shoulder, looking_back_right_shoulder]
+    tasklevel: [hand_over]
+  entry_exit_and_doors:
+    midlevel: [entering_car, exiting_car, opening_door_inside, opening_door_outside, closing_door_inside, closing_door_outside, moving_towards_door, standing_by_the_door]
+    tasklevel: [final_task]
+  seat_belt:              # transitional; only happens at entry/exit
+    midlevel: [fastening_seat_belt, unfastening_seat_belt]
+    tasklevel: [fasten_seat_belt]

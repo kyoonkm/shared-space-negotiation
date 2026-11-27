@@ -1,0 +1,555 @@
+[
+  {
+    "label": "air drumming",
+    "phrase": "air drumming in seat",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "applying cream",
+    "phrase": "applying cream to skin",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "beatboxing",
+    "phrase": "beatboxing vocally in seat",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "being excited",
+    "phrase": "feeling excited in seat",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "bending back",
+    "phrase": "bending back in seat",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "blowing bubble gum",
+    "phrase": "blowing bubble gum",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "blowing nose",
+    "phrase": "blowing nose",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "braiding hair",
+    "phrase": "braiding hair",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "brushing hair",
+    "phrase": "brushing own hair",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "brushing teeth",
+    "phrase": "brushing teeth",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "building lego",
+    "phrase": "assembling lego bricks",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "calculating",
+    "phrase": "calculating numbers in head",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "card stacking",
+    "phrase": "stacking cards in seat",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "checking watch",
+    "phrase": "checking watch",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "chewing gum",
+    "phrase": "chewing gum",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "coloring in",
+    "phrase": "coloring in a picture",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "combing hair",
+    "phrase": "combing hair",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "coughing",
+    "phrase": "coughing",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "counting money",
+    "phrase": "counting money",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "cracking neck",
+    "phrase": "cracking neck while seated",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "crocheting",
+    "phrase": "crocheting with yarn",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "crying",
+    "phrase": "crying in seat",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "curling eyelashes",
+    "phrase": "curling eyelashes",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "doing jigsaw puzzle",
+    "phrase": "assembling a jigsaw puzzle",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "doing sudoku",
+    "phrase": "solving a sudoku puzzle",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "embroidering",
+    "phrase": "embroidering by hand",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "fidgeting",
+    "phrase": "fidgeting in seat",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "filling eyebrows",
+    "phrase": "filling eyebrows with makeup",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "fixing hair",
+    "phrase": "fixing hair",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "folding clothes",
+    "phrase": "folding clothes on lap",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "folding napkins",
+    "phrase": "folding napkins",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "folding paper",
+    "phrase": "folding paper",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "front raises",
+    "phrase": "doing front raises seated",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "gargling",
+    "phrase": "gargling",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "headbanging",
+    "phrase": "headbanging to music",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "ironing hair",
+    "phrase": "straightening hair",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "knitting",
+    "phrase": "knitting while seated",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "laughing",
+    "phrase": "laughing",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "lifting hat",
+    "phrase": "lifting a hat",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "listening with headphones",
+    "phrase": "listening to headphones",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "looking in mirror",
+    "phrase": "looking in mirror",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "making balloon shapes",
+    "phrase": "twisting balloons into shapes",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "making paper aeroplanes",
+    "phrase": "folding paper airplanes",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "needle felting",
+    "phrase": "needle felting wool",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "opening present",
+    "phrase": "opening a present",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "playing controller",
+    "phrase": "playing video game",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "playing rubiks cube",
+    "phrase": "solving a rubik's cube",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "putting in contact lenses",
+    "phrase": "putting in contact lenses",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "putting on eyeliner",
+    "phrase": "applying eyeliner",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "putting on foundation",
+    "phrase": "applying foundation makeup",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "putting on lipstick",
+    "phrase": "applying lipstick in seat",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "putting on mascara",
+    "phrase": "applying mascara",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "ripping paper",
+    "phrase": "tearing paper by hand",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "scrubbing face",
+    "phrase": "scrubbing face",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "shining flashlight",
+    "phrase": "shining a flashlight",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "shouting",
+    "phrase": "shouting while seated",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "shuffling cards",
+    "phrase": "shuffling playing cards",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "singing",
+    "phrase": "singing in the seat",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "sleeping",
+    "phrase": "sleeping in the seat",
+    "judge_decision": "yes",
+    "protected_state": true,
+    "human_note": ""
+  },
+  {
+    "label": "sneezing",
+    "phrase": "sneezing in seat",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "stacking dice",
+    "phrase": "stacking dice",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "stretching arm",
+    "phrase": "stretching arm in seat",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "stretching leg",
+    "phrase": "stretching leg in seat",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "sucking lolly",
+    "phrase": "sucking a lollipop",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "taking photo",
+    "phrase": "taking photos from seat",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "tossing coin",
+    "phrase": "flipping a coin",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "tying bow tie",
+    "phrase": "tying a bow tie",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "tying necktie",
+    "phrase": "tying a necktie",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "tying shoe laces",
+    "phrase": "tying shoe laces",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "using inhaler",
+    "phrase": "using an inhaler",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "waking up",
+    "phrase": "waking up in seat",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "whistling",
+    "phrase": "whistling",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "wrapping present",
+    "phrase": "wrapping a gift",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "yawning",
+    "phrase": "yawning in the seat",
+    "judge_decision": "yes",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "curling hair",
+    "phrase": "curling hair in seat",
+    "judge_decision": "uncertain",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "drawing",
+    "phrase": "sketching in seat",
+    "judge_decision": "uncertain",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "massaging neck",
+    "phrase": "massaging own neck",
+    "judge_decision": "uncertain",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "packing",
+    "phrase": "packing a small bag",
+    "judge_decision": "uncertain",
+    "protected_state": false,
+    "human_note": ""
+  },
+  {
+    "label": "putting on shoes",
+    "phrase": "putting on shoes",
+    "judge_decision": "uncertain",
+    "protected_state": false,
+    "human_note": ""
+  }
+]

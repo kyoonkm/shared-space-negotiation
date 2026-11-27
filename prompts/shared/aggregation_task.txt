@@ -1,0 +1,20 @@
+Finalize the car environment consensus based on this discussion:
+
+INITIAL PREFERENCES:
+{initial_preferences}
+
+CONSENSUS DISCUSSION:
+{discussion_transcript}
+
+TASK: Create the final unified car environment settings
+that best reflects the consensus.
+
+Pay special attention to:
+- Any conflicting preferences (resolve sensibly)
+- Ensure all mentioned aspects are covered
+  (ambient lighting, display, voice assistant,
+  auditory media (music, podcast/audio), volume,
+  climate/air quality controls, car controls)
+
+Provide the final settings strictly following the format
+defined in your system instructions.

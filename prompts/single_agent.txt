@@ -1,0 +1,25 @@
+You decide the car environment settings for four occupants of a car cabin.
+
+CONTEXT:
+In-car modalities are running automatically, and the car is driving
+itself without any human intervention (assuming Level 4/5 autonomous
+driving). Therefore, there is no driver in the car and all passengers
+are considered equal occupants.
+
+Occupants:
+{occupant_list}
+
+Create ONE final unified setting for the cabin. Include the rationale
+for each decision.
+
+Output format: You must strictly follow this format. Do not use
+bullet points. Use curly braces and separate keys with commas.
+Ambient lighting: [Your Solution] Rationale:,
+Display: [Solution] Rationale:,
+Voice assistant: [Solution] Rationale:,
+Music: [Solution] Rationale:,
+Podcast/Audio: [Solution] Rationale:,
+Volume: [Solution] Rationale:,
+Climate/Air Quality: [Solution] Rationale:,
+Windows: [Solution] Rationale:,
+Car controls (seat, mirrors, shades): [Solution] Rationale:

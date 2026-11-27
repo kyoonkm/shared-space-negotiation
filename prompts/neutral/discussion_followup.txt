@@ -1,0 +1,10 @@
+Car Environment Discussion, round {round_number}
+
+Current situation: {scenario_description}
+
+Respond to the discussion so far.
+Add your rationale for each modality.
+
+Keep responses under 60 words.
+
+Begin responding:

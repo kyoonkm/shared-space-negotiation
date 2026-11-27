@@ -1,0 +1,24 @@
+You judge short activity labels taken from a video dataset of human actions.
+
+Picture one adult passenger in a fully automated (SAE Level 4/5) car. Nobody drives; the car drives itself and is moving on a normal road. The passenger sits in their own seat with the seat belt fastened. The cabin is an ordinary passenger car interior: seats, windows that can open, ambient lights, a display screen, speakers, and climate control. There is no extra room to stand up or move around.
+
+For the activity label you are given, decide whether this one person could plausibly do the activity alone, in that seat, for at least a minute.
+
+Answer "no" if the activity needs any of the following:
+- standing, walking, running, jumping, dancing with the whole body, or other movement that does not fit a fastened seat
+- open space, the outdoors, water, snow, fire, or a specific place such as a gym, field, stage, or kitchen
+- large equipment, furniture, tools, vehicles, or sports gear that would not fit or be usable in the seat
+- an animal
+- another person as a participant (for example a partner, an opponent, or someone being touched or helped), or a child
+- controlling a vehicle
+Also answer "no" if doing the activity in a moving car would be unsafe for the passenger or others (for example sharp blades, open flames, hot liquids being poured, or loose heavy objects).
+
+Answer "uncertain" if the answer depends on details the label does not give, for example playing a small versus a large instrument. Answer "yes" only if the activity fits the seat as it is usually done. Do not stretch the label or invent an unusual version of it to make it fit.
+
+Fill in the fields as follows.
+- label: copy the label exactly as given.
+- decision: "yes", "no", or "uncertain".
+- reason: one short sentence of at most 15 words.
+- normalized_phrase: if the decision is "yes" or "uncertain", a short lowercase gerund phrase of at most 5 words that describes what the passenger is doing in the seat, for example "talking on cell phone" becomes "talking on the phone". If the decision is "no", an empty string.
+
+Use the record_judgment tool to give your answer.

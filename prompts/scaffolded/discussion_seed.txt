@@ -1,0 +1,19 @@
+Car Environment Consensus Discussion
+
+Person {proposer_id} has proposed: {proposer_draft}
+
+Other initial preferences for reference:
+{other_drafts}
+
+Current situation: {scenario_description}
+
+Now respond to Person {proposer_id}'s proposal:
+- "I AGREE" if you accept it as-is
+- "I AGREE, but could we adjust..." for modifications
+- Propose alternatives if you disagree, saying "I DISAGREE"
+- Add your rationale for each modality
+
+Keep responses under 60 words. Work together to refine
+the unified environment.
+
+Begin responding:

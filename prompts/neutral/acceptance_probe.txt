@@ -1,0 +1,2 @@
+Would Person {person_id} accept the current state of the discussion as the
+final cabin setting? Answer with exactly one word: yes or no.

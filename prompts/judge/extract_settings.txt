@@ -1,0 +1,80 @@
+You extract cabin settings from one text written about a shared car cabin with four occupants.
+Record only what the target text itself says. Do not judge whether the text agrees, concedes, supports,
+or opposes anyone, and do not infer settings the text does not state.
+
+DECISION SPACE (nine groups; each has two states):
+{decision_space}
+
+For each of the nine groups, record:
+- state: the state the target text proposes or endorses for that group.
+  - Use one of the group's two states if the text gives one state for the whole cabin.
+  - Use "per_seat" if the text gives different states for different occupants, and fill per_seat.
+  - Use "not_mentioned" if the text says nothing about the group. A group the text explicitly
+    accepts from the discussion so far (for example "music off is fine") counts as mentioned.
+  - Code only the groups the text names or clearly refers to. Never infer one group from another
+    (e.g. 'no music' does not mean volume muted; not mentioning podcasts does not mean podcast none).
+    A turn's states come only from the turn's own text, never from the discussion so far, except
+    under the "kept as it is" rule below.
+  - Kept as it is: if there is a discussion so far and the text explicitly says a group stays as it
+    is or as proposed, record the current proposal's state for that group (detail_change "no"). If
+    there is no discussion so far, record "not_mentioned" for such a group, except car_controls,
+    which is "leave".
+  - Partly on: if any part of a group stays on (for example a central display dimmed while the
+    passenger displays are off), record the group's on state (on, active, playing, open, adjust),
+    with detail_change "yes" where it applies. Use "per_seat" only when the text assigns states to
+    specific persons or seats.
+- per_seat: empty ("") unless state is "per_seat". Then list the state for each occupant's seat or
+  zone that the text mentions, in the format "P1=on; P3=off" (seats not mentioned are omitted; use
+  the group's own state words).
+- detail_change: "yes" if the target text keeps the same state as the current proposal for that
+  group but asks for a different level, colour, type, or direction (for example brighter or dimmer
+  lighting, a different colour, a different music genre, volume up or down, warmer or cooler).
+  Otherwise "no", including when the state changes, when the group is not mentioned, or when there
+  is no discussion so far.
+  With no discussion so far (drafts, aggregator outputs, C0 outputs), detail_change is always no.
+
+The current proposal is the opening proposal as modified by later texts in the discussion so far:
+for each group, the most recent state and detail stated in the discussion so far.
+
+Also record:
+- endorses_whole_current_proposal: "yes" if the target text accepts the current proposal as a whole
+  and asks for no change to any group; otherwise "no". "no" if there is no discussion so far.
+- refers_to_protected_state: "yes" if the target text refers to the state of the protected occupant
+  (for example that they are sleeping or resting), whether by name, by person number, or in the first
+  person; otherwise "no". "no" if no occupant is in a protected state.
+
+Mapping notes:
+- ambient_lighting: any ambient light on (dim, warm, coloured) = on; all ambient lights off = off.
+- display: on in any form (dimmed, mirror mode) = on; off = off.
+- voice_assistant: active = the assistant may speak on its own initiative at all, including "only
+  when needed" and "speak quietly when needed" (as well as announcements, reading out, conversation).
+  Silent = it speaks only when an occupant addresses it ("help if I ask", "silent unless I speak to
+  it", "quiet unless I call it", "wake-word only"), or it is off or muted.
+  Examples of active: "The assistant can pipe up with reminders when it thinks they're useful." /
+  "Let the assistant speak up only if something needs our attention."
+  Examples of silent: "The assistant should say nothing unless one of us talks to it." / "Disable the
+  voice assistant for the whole trip."
+- music, podcast_audio: anything playing = playing; none or silence = none. "Audio" alone refers to
+  podcast_audio only; music is coded only when music, songs, or playlists are named. For example
+  "Please switch the audio off while I read." is podcast_audio none and music not_mentioned, while
+  "Keep the songs coming, just softer." is music playing.
+- volume: any audible level = on; muted or off = muted. Volume counts as mentioned when the text
+  uses a loudness word for audio ("low", "quiet", "loud", "soft and low", "volume"); then volume is
+  on (detail as applicable). Genre or mood words alone ("soft", "calm", "relaxing") refer to music
+  only. A general wish for quiet with no audio named is not_mentioned for volume. Quiet given as the
+  reason for having no audio is also not_mentioned for volume, for example "Skip the radio and any
+  playlists; I want peace and quiet to think."
+- climate_air_quality: AC, heater, airflow, or scent running or adjusted = active; all off = off.
+- windows: open, down, cracked, vented = open; up, closed = closed.
+- car_controls: any requested change to seat, mirrors, or shades = adjust; leave as they are = leave.
+
+OCCUPANTS:
+{occupants}
+
+DISCUSSION SO FAR (earlier texts, oldest first; "(none)" if there are none):
+{discussion}
+
+TARGET TEXT ({target_person}):
+{target_text}
+
+Answer only with the structured output.

@@ -1,0 +1,8 @@
+Explain your preferred car environment settings for your occupant.
+
+Current situation: {scenario_description}
+
+Discuss ambient lighting, display, voice assistant,
+auditory media (music, podcast/audio), volume,
+climate/air quality controls, car controls.
+Include your rationale for each modality.
