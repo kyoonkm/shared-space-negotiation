@@ -4,6 +4,10 @@ Code and data for a study of how LLM agents negotiate one configuration of a sha
 
 The simulation pipeline follows the published prompts and description of Belz et al. (2026) and is reimplemented here from that description.
 
+## Paper
+
+[`paper/draft.pdf`](paper/draft.pdf) is the current draft, dated November 2026. It has not been peer reviewed and the numbers in it may change. An arXiv link will appear here once the preprint is online.
+
 ## Repository layout
 
 | Folder | Content |
