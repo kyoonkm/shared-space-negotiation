@@ -74,59 +74,7 @@ python analysis/judge/run_extraction.py --submit --yes  # Anthropic Message Batc
 python analysis/judge/run_extraction.py --collect
 ```
 
-**5. Analysis** (no API calls; reads only frozen runs and the judge outputs)
-
-```sh
-# descriptive summary (summary.md)
-python analysis/descriptive/loader.py
-python analysis/descriptive/c3_stopping.py
-python analysis/descriptive/relationship_mentions.py
-python analysis/descriptive/norm_clusters.py
-python analysis/descriptive/summarize.py
-
-python analysis/descriptive/norm_clusters_label.py
-
-# research questions
-python analysis/descriptive/rq1_opposition.py
-python analysis/descriptive/rq2_aggregator.py
-python analysis/descriptive/per_seat_share.py
-python analysis/descriptive/rq3_concession.py
-python analysis/descriptive/rq4_retention.py
-python analysis/descriptive/rq_explanatory.py
-python analysis/descriptive/rq_samplesize.py
-
-# norms (RQ4); reads rq_explanatory.py outputs
-python analysis/descriptive/norm_metrics.py             # uses the hand labels in data/norms/cluster_types.csv
-
-# judge test-retest
-python analysis/judge/retest.py
-
-# exploratory E1-E3 and the Study 2 held-out check
-python analysis/discussion_effects/e1_gain.py
-python analysis/discussion_effects/e2_unique.py
-python analysis/discussion_effects/e3_agreement.py
-python analysis/discussion_effects/e3_advocacy.py
-python analysis/discussion_effects/e3_budget.py
-python analysis/discussion_effects/social_choice.py
-python analysis/discussion_effects/s2_holdout.py
-python analysis/discussion_effects/e3_lowest_groups.py   # reads e3_agreement.py and s2_holdout.py outputs
-python analysis/discussion_effects/report.py
-
-# non-LLM baselines and oracles (read the E1-E3 outputs above)
-python analysis/baselines/run.py
-python analysis/baselines/winner_change.py
-
-# decision step: rerun only the aggregator on the stored Neutral requests (API calls, costs money),
-# code the new final settings with the judge, then score them (paper, Appendix C.4)
-python analysis/decision_step/rerun_aggregator.py --arm control --model sonnet   # arms: control, bestmin, shares
-python analysis/decision_step/judge_finals.py --submit --yes
-python analysis/decision_step/judge_finals.py --collect
-python analysis/decision_step/analyze.py
-```
-
-Further checks and exploratory follow-ups, each run on its own after the steps above: `analysis/descriptive/{c3_checks,separability_strict,distress_counts}.py`, `analysis/judge/{blinding_cues,parse_report,leak_check}.py`, `analysis/discussion_effects/{e3_advocacy_sample,s2_draft_uptake,s2_draft_uptake_vocab,s2_lone_gap}.py`; `analysis/descriptive/results_report.py` collects the RQ1-RQ4 tables into one file.
-
-Outputs are written to `analysis/outputs/` and `results/baselines/`. Bootstrap and clustering seeds are fixed in the scripts (`rq_common.py`, `norm_clusters.py`).
+**5. Analysis** (no API calls). The scripts in `analysis/` read the frozen runs and the judge outputs and write to `analysis/outputs/` and `results/baselines/`. Bootstrap and clustering seeds are fixed in the scripts.
 
 ## Models
 
