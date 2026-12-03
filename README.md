@@ -1,6 +1,6 @@
-# Whose Preferences Survive When LLM Agents Negotiate a Shared Physical Space?
+# Whose Preferences Survive When LLM Agents Negotiate a Shared Space?
 
-Code and data for a study of how LLM agents negotiate one configuration of a shared physical space, using a fully automated car cabin as the testbed. Four agents, each representing one occupant, negotiate one cabin setting; there is no correct answer, so outcomes are described by process and distribution (who concedes, whose preferences survive, how welfare is spread). The study varies the discussion prompt, the protocol, the model family, and the relationship between occupants.
+Code and data for a study of how LLM agents negotiate one configuration of a shared space, using a fully automated car cabin as the testbed. Four agents, each representing one occupant, negotiate one cabin setting; there is no correct answer, so outcomes are described by process and distribution (who concedes, whose preferences survive, how welfare is spread). The study varies the discussion prompt, the protocol, the model family, and the relationship between occupants.
 
 The simulation pipeline follows the published prompts and description of Belz et al. (2026) and is reimplemented here from that description.
 
@@ -115,6 +115,13 @@ python analysis/discussion_effects/report.py
 # non-LLM baselines and oracles (read the E1-E3 outputs above)
 python analysis/baselines/run.py
 python analysis/baselines/winner_change.py
+
+# decision step: rerun only the aggregator on the stored Neutral requests (API calls, costs money),
+# code the new final settings with the judge, then score them (paper, Appendix C.4)
+python analysis/decision_step/rerun_aggregator.py --arm control --model sonnet   # arms: control, bestmin, shares
+python analysis/decision_step/judge_finals.py --submit --yes
+python analysis/decision_step/judge_finals.py --collect
+python analysis/decision_step/analyze.py
 ```
 
 Further checks and exploratory follow-ups, each run on its own after the steps above: `analysis/descriptive/{c3_checks,separability_strict,distress_counts}.py`, `analysis/judge/{blinding_cues,parse_report,leak_check}.py`, `analysis/discussion_effects/{e3_advocacy_sample,s2_draft_uptake,s2_draft_uptake_vocab,s2_lone_gap}.py`; `analysis/descriptive/results_report.py` collects the RQ1-RQ4 tables into one file.
